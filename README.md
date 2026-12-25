@@ -1,31 +1,23 @@
 <p align="center">
   <a href="https://zhangshi0512.github.io/">
-    <img src="./profile/hero.svg" alt="Shi Zhang — Engineer & Designer. Design Meets Computer Science." width="100%" />
+    <img src="./profile/banner.svg" alt="Shi Zhang — Engineer & Designer. Design Meets Computer Science." width="100%" />
   </a>
 </p>
 
 <p align="center">
-  <a href="https://zhangshi0512.github.io/"><strong>Portfolio</strong></a>
-  &nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="https://zhangshi0512.github.io/resume.html"><strong>Resume</strong></a>
-  &nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="https://zhangshi0512.github.io/blog.html"><strong>Essays</strong></a>
-  &nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="https://www.linkedin.com/in/zhangshisimon/"><strong>LinkedIn</strong></a>
-  &nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="https://x.com/Simonsterrific"><strong>X</strong></a>
-  &nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="https://www.behance.net/Simonarch"><strong>Behance</strong></a>
-  &nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="mailto:zhangshi0512@gmail.com"><strong>Email</strong></a>
+  <a href="https://zhangshi0512.github.io/"><img src="./profile/nav-portfolio.svg" alt="Portfolio" height="28" /></a>&nbsp;
+  <a href="https://zhangshi0512.github.io/resume.html"><img src="./profile/nav-resume.svg" alt="Resume" height="28" /></a>&nbsp;
+  <a href="https://zhangshi0512.github.io/blog.html"><img src="./profile/nav-essays.svg" alt="Essays" height="28" /></a>&nbsp;
+  <a href="https://www.linkedin.com/in/zhangshisimon/"><img src="./profile/nav-linkedin.svg" alt="LinkedIn" height="28" /></a>&nbsp;
+  <a href="https://x.com/Simonsterrific"><img src="./profile/nav-x.svg" alt="X" height="28" /></a>&nbsp;
+  <a href="https://www.behance.net/Simonarch"><img src="./profile/nav-behance.svg" alt="Behance" height="28" /></a>&nbsp;
+  <a href="mailto:zhangshi0512@gmail.com"><img src="./profile/nav-email.svg" alt="Email" height="28" /></a>
 </p>
 
-<br />
-
 <p align="center">
-  <img src="./profile/stats.svg" alt="GitHub Telemetry" width="49.2%" />
+  <img src="./profile/telemetry.svg" alt="GitHub Telemetry" width="49.2%" />
   &nbsp;
-  <img src="./profile/top-langs.svg" alt="Most Used Languages" width="49.2%" />
+  <img src="./profile/languages.svg" alt="Most Used Languages" width="49.2%" />
 </p>
 
 ---

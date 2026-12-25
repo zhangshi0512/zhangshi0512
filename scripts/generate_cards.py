@@ -463,11 +463,40 @@ def render_langs_svg(
 """
 
 
+def render_nav_pill_svg(label: str, accent: bool = False) -> str:
+    text = label.upper()
+    w = max(52, len(text) * 8 + 38)
+    h = 28
+    stroke = BORDER_ACCENT if accent else BORDER
+    dot = ACCENT_BRIGHT if accent else ACCENT
+    fg = FG if accent else FG_DIM
+    return f"""<svg width="{w}" height="{h}" viewBox="0 0 {w} {h}" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="{html.escape(label)}">
+  <rect x="0.5" y="0.5" width="{w - 1}" height="{h - 1}" rx="6" fill="{BG}" stroke="{stroke}" stroke-width="1"/>
+  <rect x="12" y="11.5" width="5" height="5" fill="{dot}"/>
+  <text x="25" y="17.5" font-family="{FONT_MONO}" font-size="10.5" font-weight="600" letter-spacing="1.6" fill="{fg}">{html.escape(text)}</text>
+</svg>
+"""
+
+
 def atomic_write(path: Path, content: str) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
     tmp = path.with_suffix(path.suffix + ".tmp")
     tmp.write_text(content, encoding="utf-8", newline="\n")
     tmp.replace(path)
+
+
+def update_readme_cache_buster(version: str) -> None:
+    readme_path = ROOT_DIR / "README.md"
+    if not readme_path.exists():
+        return
+    content = readme_path.read_text(encoding="utf-8")
+    updated = re.sub(
+        r"(\./profile/(?:banner|telemetry|languages)\.svg)(?:\?v=[^\"'\s>]+)?",
+        rf"\1?v={version}",
+        content,
+    )
+    if updated != content:
+        atomic_write(readme_path, updated)
 
 
 def main() -> int:
@@ -488,7 +517,9 @@ def main() -> int:
         print(f"[generate_cards] Failed to fetch GitHub data: {exc}", file=sys.stderr)
         return 1
 
-    updated_date = dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%d")
+    now_utc = dt.datetime.now(dt.timezone.utc)
+    updated_date = now_utc.strftime("%Y-%m-%d")
+    cache_version = now_utc.strftime("%Y%m%d%H%M")
 
     hero_svg = render_hero_svg()
     stats_svg = render_stats_svg(
@@ -507,9 +538,23 @@ def main() -> int:
         updated_date=updated_date,
     )
 
-    atomic_write(PROFILE_DIR / "hero.svg", hero_svg)
-    atomic_write(PROFILE_DIR / "stats.svg", stats_svg)
-    atomic_write(PROFILE_DIR / "top-langs.svg", langs_svg)
+    atomic_write(PROFILE_DIR / "banner.svg", hero_svg)
+    atomic_write(PROFILE_DIR / "telemetry.svg", stats_svg)
+    atomic_write(PROFILE_DIR / "languages.svg", langs_svg)
+
+    nav_items = [
+        ("portfolio", "Portfolio", True),
+        ("resume", "Resume", False),
+        ("essays", "Essays", False),
+        ("linkedin", "LinkedIn", False),
+        ("x", "X", False),
+        ("behance", "Behance", False),
+        ("email", "Email", False),
+    ]
+    for slug, label, is_accent in nav_items:
+        atomic_write(PROFILE_DIR / f"nav-{slug}.svg", render_nav_pill_svg(label, accent=is_accent))
+
+    update_readme_cache_buster(cache_version)
 
     print(
         f"[generate_cards] Updated SVGs for {USERNAME}: "
