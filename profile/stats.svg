@@ -1,15 +1,66 @@
-
-    <svg width="576.5"  height="120" viewBox="0 0 576.5 120" fill="#fffefe" xmlns="http://www.w3.org/2000/svg">
-    <style>
-    .text { font: 600 16px 'Segoe UI', Ubuntu, Sans-Serif; fill: #2f80ed }
-    .small { font: 600 12px 'Segoe UI', Ubuntu, Sans-Serif; fill: #434d58 }
-    .gray { fill: #858585 }
-    </style>
-    <rect x="0.5" y="0.5" width="575.5" height="99%" rx="4.5" fill="#fffefe" stroke="#e4e2e2"/>
-    <text x="25" y="45" class="text">Something went wrong! file an issue at https://tiny.one/readme-stats</text>
-    <text data-testid="message" x="25" y="55" class="text small">
-      <tspan x="25" dy="18">Resource not accessible by personal access token</tspan>
-      <tspan x="25" dy="18" class="gray">OK</tspan>
-    </text>
-    </svg>
+<svg width="540" height="250" viewBox="0 0 540 250" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="GitHub Telemetry for zhangshi0512">
+  <title>zhangshi0512 — GitHub Telemetry</title>
   
+  <defs>
+    <pattern id="stats-grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#221b13" stroke-width="0.75"/>
+    </pattern>
+    <radialGradient id="stats-glow" cx="85%" cy="18%" r="55%">
+      <stop offset="0%" stop-color="#d96b27" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#130f0a" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="stats-accent-line" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#eb8944"/>
+      <stop offset="100%" stop-color="#d96b27" stop-opacity="0.25"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="539" height="249" rx="10" fill="#130f0a" stroke="#33291e" stroke-width="1"/>
+  <rect x="1" y="1" width="538" height="248" rx="9.5" fill="url(#stats-grid)"/>
+  <rect x="1" y="1" width="538" height="248" rx="9.5" fill="url(#stats-glow)"/>
+  
+  <g stroke="#5e4630" stroke-width="0.9" opacity="0.85">
+    <path d="M 12 18 V 12 H 18" fill="none"/>
+    <path d="M 522 12 H 528 V 18" fill="none"/>
+    <path d="M 12 232 V 238 H 18" fill="none"/>
+    <path d="M 522 238 H 528 V 232" fill="none"/>
+  </g>
+
+  <!-- Header -->
+  <rect x="28" y="24" width="5" height="5" fill="#d96b27"/>
+  <text x="41" y="30" font-family="'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" letter-spacing="2" fill="#eb8944">02 / GITHUB TELEMETRY</text>
+  <text x="512" y="30" text-anchor="end" font-family="'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" letter-spacing="1.4" fill="#6d6458">@ZHANGSHI0512</text>
+  <text x="28" y="58" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="700" letter-spacing="2.4" fill="#f3ebd9">ENGINEERING METRICS</text>
+  <line x1="28" y1="71" x2="512" y2="71" stroke="url(#stats-accent-line)" stroke-width="1"/>
+
+  <!-- 2x2 Metrics Grid -->
+  <g transform="translate(28, 86)">
+    <rect x="0" y="0" width="234" height="54" rx="6" fill="#19140e" fill-opacity="0.78" stroke="#33291e" stroke-width="0.9"/>
+    <rect x="0" y="10" width="2.5" height="34" rx="1.25" fill="#d96b27"/>
+    <text x="16" y="21" font-family="'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" letter-spacing="1.6" fill="#9c9182">CONTRIBUTIONS · 1Y</text>
+    <text x="16" y="44" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="700" letter-spacing="0.8" fill="#eb8944">177</text>
+  </g>
+  <g transform="translate(278, 86)">
+    <rect x="0" y="0" width="234" height="54" rx="6" fill="#19140e" fill-opacity="0.78" stroke="#33291e" stroke-width="0.9"/>
+    <rect x="0" y="10" width="2.5" height="34" rx="1.25" fill="#5e4630"/>
+    <text x="16" y="21" font-family="'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" letter-spacing="1.6" fill="#9c9182">STARS EARNED</text>
+    <text x="16" y="44" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="700" letter-spacing="0.8" fill="#f3ebd9">23</text>
+  </g>
+  <g transform="translate(28, 152)">
+    <rect x="0" y="0" width="234" height="54" rx="6" fill="#19140e" fill-opacity="0.78" stroke="#33291e" stroke-width="0.9"/>
+    <rect x="0" y="10" width="2.5" height="34" rx="1.25" fill="#5e4630"/>
+    <text x="16" y="21" font-family="'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" letter-spacing="1.6" fill="#9c9182">PULL REQUESTS</text>
+    <text x="16" y="44" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="700" letter-spacing="0.8" fill="#f3ebd9">32</text>
+  </g>
+  <g transform="translate(278, 152)">
+    <rect x="0" y="0" width="234" height="54" rx="6" fill="#19140e" fill-opacity="0.78" stroke="#33291e" stroke-width="0.9"/>
+    <rect x="0" y="10" width="2.5" height="34" rx="1.25" fill="#5e4630"/>
+    <text x="16" y="21" font-family="'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" letter-spacing="1.6" fill="#9c9182">PUBLIC REPOS</text>
+    <text x="16" y="44" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="700" letter-spacing="0.8" fill="#f3ebd9">93</text>
+  </g>
+
+  <!-- Footer -->
+  <line x1="28" y1="219" x2="512" y2="219" stroke="#33291e" stroke-width="0.8"/>
+  <text x="28" y="236" font-family="'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" letter-spacing="1.3" fill="#6d6458">ISSUES 1  ·  FOLLOWERS 20</text>
+  <text x="512" y="236" text-anchor="end" font-family="'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" letter-spacing="1.2" fill="#6d6458">SYNCED 2026-12-25</text>
+</svg>

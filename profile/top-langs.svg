@@ -1,239 +1,95 @@
-
-      <svg
-        width="300"
-        height="165"
-        viewBox="0 0 300 165"
-        fill="none"
-        xmlns="http://www.w3.org/2000/svg"
-        role="img"
-        aria-labelledby="descId"
-      >
-        <title id="titleId"></title>
-        <desc id="descId"></desc>
-        <style>
-          .header {
-            font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
-            fill: #2f80ed;
-            animation: fadeInAnimation 0.8s ease-in-out forwards;
-          }
-          @supports(-moz-appearance: auto) {
-            /* Selector detects Firefox */
-            .header { font-size: 15.5px; }
-          }
-          
-    @keyframes slideInAnimation {
-      from {
-        width: 0;
-      }
-      to {
-        width: calc(100%-100px);
-      }
-    }
-    @keyframes growWidthAnimation {
-      from {
-        width: 0;
-      }
-      to {
-        width: 100%;
-      }
-    }
-    .stat {
-      font: 600 14px 'Segoe UI', Ubuntu, "Helvetica Neue", Sans-Serif; fill: #434d58;
-    }
-    @supports(-moz-appearance: auto) {
-      /* Selector detects Firefox */
-      .stat { font-size:12px; }
-    }
-    .bold { font-weight: 700 }
-    .lang-name {
-      font: 400 11px "Segoe UI", Ubuntu, Sans-Serif;
-      fill: #434d58;
-    }
-    .stagger {
-      opacity: 0;
-      animation: fadeInAnimation 0.3s ease-in-out forwards;
-    }
-    #rect-mask rect{
-      animation: slideInAnimation 1s ease-in-out forwards;
-    }
-    .lang-progress{
-      animation: growWidthAnimation 0.6s ease-in-out forwards;
-    }
-    
-
-          
-      /* Animations */
-      @keyframes scaleInAnimation {
-        from {
-          transform: translate(-5px, 5px) scale(0);
-        }
-        to {
-          transform: translate(-5px, 5px) scale(1);
-        }
-      }
-      @keyframes fadeInAnimation {
-        from {
-          opacity: 0;
-        }
-        to {
-          opacity: 1;
-        }
-      }
-    
-          
-        </style>
-
-        
-
-        <rect
-          data-testid="card-bg"
-          x="0.5"
-          y="0.5"
-          rx="4.5"
-          height="99%"
-          stroke="#e4e2e2"
-          width="299"
-          fill="#fffefe"
-          stroke-opacity="1"
-        />
-
-        
-      <g
-        data-testid="card-title"
-        transform="translate(25, 35)"
-      >
-        <g transform="translate(0, 0)">
-      <text
-        x="0"
-        y="0"
-        class="header"
-        data-testid="header"
-      >Most Used Languages</text>
-    </g>
-      </g>
-    
-
-        <g
-          data-testid="main-card-body"
-          transform="translate(0, 55)"
-        >
-          
-    <svg data-testid="lang-items" x="25">
-      
+<svg width="540" height="250" viewBox="0 0 540 250" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Most Used Languages">
+  <title>Most Used Languages</title>
   
-      <mask id="rect-mask">
-          <rect x="0" y="0" width="250" height="8" fill="white" rx="5"/>
-        </mask>
-        
-        <rect
-          mask="url(#rect-mask)"
-          data-testid="lang-progress"
-          x="0"
-          y="0"
-          width="83.06"
-          height="8"
-          fill="#f1e05a"
-        />
-      
-        <rect
-          mask="url(#rect-mask)"
-          data-testid="lang-progress"
-          x="83.06"
-          y="0"
-          width="71.73"
-          height="8"
-          fill="#3178c6"
-        />
-      
-        <rect
-          mask="url(#rect-mask)"
-          data-testid="lang-progress"
-          x="154.79000000000002"
-          y="0"
-          width="29.8"
-          height="8"
-          fill="#b07219"
-        />
-      
-        <rect
-          mask="url(#rect-mask)"
-          data-testid="lang-progress"
-          x="184.59000000000003"
-          y="0"
-          width="24.84"
-          height="8"
-          fill="#e34c26"
-        />
-      
-        <rect
-          mask="url(#rect-mask)"
-          data-testid="lang-progress"
-          x="209.43000000000004"
-          y="0"
-          width="22.88"
-          height="8"
-          fill="#3572A5"
-        />
-      
-        <rect
-          mask="url(#rect-mask)"
-          data-testid="lang-progress"
-          x="232.31000000000003"
-          y="0"
-          width="17.69"
-          height="8"
-          fill="#f34b7d"
-        />
-      
-      
-    <g transform="translate(0, 25)">
-      <g transform="translate(0, 0)"><g transform="translate(0, 0)">
-    <g class="stagger" style="animation-delay: 450ms">
-      <circle cx="5" cy="6" r="5" fill="#f1e05a" />
-      <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        JavaScript 33.22%
-      </text>
-    </g>
-  </g><g transform="translate(0, 25)">
-    <g class="stagger" style="animation-delay: 600ms">
-      <circle cx="5" cy="6" r="5" fill="#3178c6" />
-      <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        TypeScript 28.69%
-      </text>
-    </g>
-  </g><g transform="translate(0, 50)">
-    <g class="stagger" style="animation-delay: 750ms">
-      <circle cx="5" cy="6" r="5" fill="#b07219" />
-      <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        Java 11.92%
-      </text>
-    </g>
-  </g></g><g transform="translate(150, 0)"><g transform="translate(0, 0)">
-    <g class="stagger" style="animation-delay: 450ms">
-      <circle cx="5" cy="6" r="5" fill="#e34c26" />
-      <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        HTML 9.94%
-      </text>
-    </g>
-  </g><g transform="translate(0, 25)">
-    <g class="stagger" style="animation-delay: 600ms">
-      <circle cx="5" cy="6" r="5" fill="#3572A5" />
-      <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        Python 9.15%
-      </text>
-    </g>
-  </g><g transform="translate(0, 50)">
-    <g class="stagger" style="animation-delay: 750ms">
-      <circle cx="5" cy="6" r="5" fill="#f34b7d" />
-      <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        C++ 7.08%
-      </text>
-    </g>
-  </g></g>
-    </g>
+  <defs>
+    <pattern id="langs-grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#221b13" stroke-width="0.75"/>
+    </pattern>
+    <radialGradient id="langs-glow" cx="85%" cy="18%" r="55%">
+      <stop offset="0%" stop-color="#d96b27" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#130f0a" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="langs-accent-line" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#eb8944"/>
+      <stop offset="100%" stop-color="#d96b27" stop-opacity="0.25"/>
+    </linearGradient>
+  </defs>
+  <clipPath id="langs-bar-clip">
+    <rect x="0" y="0" width="484" height="10" rx="3"/>
+  </clipPath>
+
+  <rect x="0.5" y="0.5" width="539" height="249" rx="10" fill="#130f0a" stroke="#33291e" stroke-width="1"/>
+  <rect x="1" y="1" width="538" height="248" rx="9.5" fill="url(#langs-grid)"/>
+  <rect x="1" y="1" width="538" height="248" rx="9.5" fill="url(#langs-glow)"/>
   
-    </svg>
-  
-        </g>
-      </svg>
-    
+  <g stroke="#5e4630" stroke-width="0.9" opacity="0.85">
+    <path d="M 12 18 V 12 H 18" fill="none"/>
+    <path d="M 522 12 H 528 V 18" fill="none"/>
+    <path d="M 12 232 V 238 H 18" fill="none"/>
+    <path d="M 522 238 H 528 V 232" fill="none"/>
+  </g>
+
+  <!-- Header -->
+  <rect x="28" y="24" width="5" height="5" fill="#d96b27"/>
+  <text x="41" y="30" font-family="'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" letter-spacing="2" fill="#eb8944">03 / CODE COMPOSITION</text>
+  <text x="512" y="30" text-anchor="end" font-family="'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" letter-spacing="1.4" fill="#6d6458">BY BYTE VOLUME</text>
+  <text x="28" y="58" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="700" letter-spacing="2.4" fill="#f3ebd9">MOST USED LANGUAGES</text>
+  <line x1="28" y1="71" x2="512" y2="71" stroke="url(#langs-accent-line)" stroke-width="1"/>
+
+  <!-- Segmented Language Bar -->
+  <g transform="translate(28, 86)">
+    <rect x="0" y="0" width="484" height="10" rx="3" fill="#19140e"/>
+    <g clip-path="url(#langs-bar-clip)">
+      <rect x="0.00" y="0" width="170.41" height="10" fill="#e6c35c"/>
+      <rect x="170.41" y="0" width="132.72" height="10" fill="#4f8fd6"/>
+      <rect x="303.14" y="0" width="55.13" height="10" fill="#c97b3a"/>
+      <rect x="358.27" y="0" width="50.66" height="10" fill="#d96b27"/>
+      <rect x="408.92" y="0" width="42.34" height="10" fill="#5b8ec4"/>
+      <rect x="451.26" y="0" width="32.74" height="10" fill="#d9637e"/>
+    </g>
+    <rect x="0.4" y="0.4" width="483.2" height="9.2" rx="2.8" stroke="#5e4630" stroke-width="0.8" fill="none"/>
+  </g>
+
+  <!-- 2x3 Legend -->
+  <g transform="translate(28, 118)">
+    <rect x="0" y="0" width="234" height="26" rx="4" fill="#19140e" fill-opacity="0.65" stroke="#33291e" stroke-width="0.75"/>
+    <rect x="10" y="9" width="8" height="8" rx="1.5" fill="#e6c35c"/>
+    <text x="26" y="17" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" letter-spacing="0.4" fill="#f3ebd9">JavaScript</text>
+    <text x="222" y="17" text-anchor="end" font-family="'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" fill="#9c9182">35.2%</text>
+  </g>
+  <g transform="translate(28, 150)">
+    <rect x="0" y="0" width="234" height="26" rx="4" fill="#19140e" fill-opacity="0.65" stroke="#33291e" stroke-width="0.75"/>
+    <rect x="10" y="9" width="8" height="8" rx="1.5" fill="#4f8fd6"/>
+    <text x="26" y="17" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" letter-spacing="0.4" fill="#f3ebd9">TypeScript</text>
+    <text x="222" y="17" text-anchor="end" font-family="'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" fill="#9c9182">27.4%</text>
+  </g>
+  <g transform="translate(28, 182)">
+    <rect x="0" y="0" width="234" height="26" rx="4" fill="#19140e" fill-opacity="0.65" stroke="#33291e" stroke-width="0.75"/>
+    <rect x="10" y="9" width="8" height="8" rx="1.5" fill="#c97b3a"/>
+    <text x="26" y="17" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" letter-spacing="0.4" fill="#f3ebd9">Java</text>
+    <text x="222" y="17" text-anchor="end" font-family="'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" fill="#9c9182">11.4%</text>
+  </g>
+  <g transform="translate(278, 118)">
+    <rect x="0" y="0" width="234" height="26" rx="4" fill="#19140e" fill-opacity="0.65" stroke="#33291e" stroke-width="0.75"/>
+    <rect x="10" y="9" width="8" height="8" rx="1.5" fill="#d96b27"/>
+    <text x="26" y="17" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" letter-spacing="0.4" fill="#f3ebd9">HTML</text>
+    <text x="222" y="17" text-anchor="end" font-family="'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" fill="#9c9182">10.5%</text>
+  </g>
+  <g transform="translate(278, 150)">
+    <rect x="0" y="0" width="234" height="26" rx="4" fill="#19140e" fill-opacity="0.65" stroke="#33291e" stroke-width="0.75"/>
+    <rect x="10" y="9" width="8" height="8" rx="1.5" fill="#5b8ec4"/>
+    <text x="26" y="17" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" letter-spacing="0.4" fill="#f3ebd9">Python</text>
+    <text x="222" y="17" text-anchor="end" font-family="'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" fill="#9c9182">8.7%</text>
+  </g>
+  <g transform="translate(278, 182)">
+    <rect x="0" y="0" width="234" height="26" rx="4" fill="#19140e" fill-opacity="0.65" stroke="#33291e" stroke-width="0.75"/>
+    <rect x="10" y="9" width="8" height="8" rx="1.5" fill="#d9637e"/>
+    <text x="26" y="17" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" letter-spacing="0.4" fill="#f3ebd9">C++</text>
+    <text x="222" y="17" text-anchor="end" font-family="'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" fill="#9c9182">6.8%</text>
+  </g>
+
+  <!-- Footer -->
+  <line x1="28" y1="219" x2="512" y2="219" stroke="#33291e" stroke-width="0.8"/>
+  <text x="28" y="236" font-family="'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" letter-spacing="1.3" fill="#6d6458">INDEXED 35 PUBLIC REPOS</text>
+  <text x="512" y="236" text-anchor="end" font-family="'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" letter-spacing="1.2" fill="#6d6458">SYNCED 2026-12-25</text>
+</svg>
