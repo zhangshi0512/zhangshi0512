@@ -7,6 +7,8 @@
 <p align="center">
   <a href="https://zhangshi0512.github.io/"><strong>Portfolio</strong></a>
   &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="https://zhangshi0512.github.io/resume.html"><strong>Resume</strong></a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
   <a href="https://zhangshi0512.github.io/blog.html"><strong>Essays</strong></a>
   &nbsp;&nbsp;·&nbsp;&nbsp;
   <a href="https://www.linkedin.com/in/zhangshisimon/"><strong>LinkedIn</strong></a>
@@ -30,23 +32,23 @@
 
 ### `01` / Profile
 
-Founding Software Engineer at **[IDitor Inc.](https://www.iditor.com/)** in San Francisco, building AI-native social systems and persistent memory infrastructure.
+**AI Software Engineer (Conversational AI)** at **Agora** (Shanghai, R&D Cloud Apps Platform / UAP Team), building brain and memory systems for Voice AI Agents.
 
-My path began in architecture (**B.Arch**, Rensselaer Polytechnic Institute; **MS Design**, University of Pennsylvania) before transitioning into computer science (**MSCS** & **Data Analytics & Engineering**, Northeastern University). Spatial reasoning, systems logic, and editorial craft shape every product I build.
+Previously architected AI-native social and memory-aware products at **IDitor Inc.** in San Francisco. My background bridges architecture (**B.Arch, Cum Laude**, Rensselaer Polytechnic Institute; **MS Design**, University of Pennsylvania) and computer science (**MSCS**, Northeastern University, GPA 3.879/4.0).
 
 > *"The best software lives at the intersection of engineering precision and design empathy."*
 
 ---
 
-### `02` / Selected Work
+### `02` / Selected Work & Awards
 
 | Project | Focus | Stack |
 | :--- | :--- | :--- |
-| **[EchoChat](https://www.iditor.com/)** | Multi-platform AI social ecosystem with automated Life Stories, AI-moderated feeds, and random-walker clustering across 40k+ geospatial memories | `Flutter` `Next.js` `Gemini / OpenAI / Claude` `Supabase` |
-| **[EchoMemory](https://chromewebstore.google.com/detail/echomemory/ajpnpcldpacnhpclcfhfgaiiokmcncdg)** | Chrome extension capturing browsing context into a persistent vector memory layer; open-sourced **OpenClaw Plugin** & **EchoMem Skill** | `TypeScript` `Vector Search` `Supabase` `OpenClaw` |
-| **[PollenBoard](https://github.com/zhangshi0512/Pollenboard)** | Responsive studio for creating, curating, and exploring AI-generated visual work | `Next.js 15` `TypeScript` `Pollinations.AI` |
+| **[CodeMem](https://github.com/zhangshi0512/CodeMem)** | **Finalist (Top 15 / 420+)**, [Memory Genesis Competition 2026](https://evermind.ai/activities#awards) (EverMind, OpenAI & AWS). MCP-based long-term pair programmer with persistent cross-session memory and project-scoped retrieval | `MCP` `TypeScript` `Memory Systems` |
+| **[EchoChat](https://www.iditor.com/)** | Multi-platform AI social ecosystem with automated Life Stories, AI-moderated feeds, and random-walker clustering across 30k+ geospatial memories | `Flutter` `Next.js` `Gemini / OpenAI / Claude` `Supabase` |
+| **[OpenClaw Plugin](https://github.com/Atlas-Graph-Academy/EchoMemory-Cloud-OpenClaw-Plugin)** & **[EchoMem](https://github.com/Atlas-Graph-Academy/EchoMem)** | Open-source memory sync & retrieval tools connecting local markdown memory with EchoMem Cloud and OpenClaw workflows | `TypeScript` `Vector Search` `Supabase` |
+| **[PollenBoard](https://github.com/zhangshi0512/Pollenboard)** | Responsive studio for creating, sharing, and exploring AI-generated images, audio, and text with speech-to-text prompting | `Next.js` `TypeScript` `Pollinations.AI` |
 | **[Real-Time AR System](https://github.com/zhangshi0512/cs5330_project04_calibration-AugmentedReality)** | Camera calibration and real-time 3D object projection with dynamic spatial interaction | `C++` `OpenCV` `Computer Vision` |
-| **[Document RAG Chat](https://rag-chatbot-lac.vercel.app/)** | Context-aware document retrieval and Q&A interface across local and cloud models | `Next.js` `React` `RAG` |
 
 ---
 
@@ -54,9 +56,9 @@ My path began in architecture (**B.Arch**, Rensselaer Polytechnic Institute; **M
 
 | Domain | Technologies |
 | :--- | :--- |
-| **Languages** | `TypeScript` · `JavaScript` · `Python` · `SQL` · `Java` · `Kotlin` · `C++` · `Dart` |
-| **Frameworks** | `Next.js` · `React` · `Flutter` · `Node.js` · `Flask` · `Vue.js` · `Spring Boot` |
-| **AI, Data & Cloud** | `LLM Orchestration (Gemini / Claude / OpenAI)` · `Vector Search & Embeddings` · `PostgreSQL / Supabase` · `OpenCV` · `Docker` · `AWS` · `Vercel` · `GitHub Actions` |
+| **Languages** | `Golang` · `Python` · `Java` · `TypeScript` · `JavaScript` · `Kotlin` · `C++` · `SQL` · `HTML/CSS` |
+| **Backend & Data** | `Node.js` · `Spring Boot` · `REST APIs` · `PostgreSQL` · `MySQL` · `MongoDB` · `Supabase` · `Firebase` · `Vercel KV` |
+| **Frontend & Tools** | `Next.js` · `React` · `Flutter` · `Docker` · `GitHub Actions` · `CI/CD` · `Selenium` · `Linux` |
 
 ---
 
@@ -72,14 +74,15 @@ Published on **[zhangshi0512.github.io](https://zhangshi0512.github.io/blog.html
 
 ---
 
-### `05` / Trajectory
+### `05` / Experience
 
 | Period | Role | Organization | Highlights |
 | :--- | :--- | :--- | :--- |
-| `Nov 2025 – Present` | **Founding Software Engineer** | IDitor Inc. · San Francisco | Architected Flutter + Next.js AI social ecosystem; 40k+ geospatial memories; OpenClaw & EchoMem |
-| `Sep 2024 – Dec 2024` | **Software Engineer** | IDitor Inc. · Hillsborough | Semantic user-matching (+20% accuracy), real-time Vercel KV search, OpenAI API (-30% latency) |
-| `May 2024 – Aug 2024` | **Software Engineer** | Graph Academy · Cupertino | Scaled concurrent capacity (+35%), boosted engagement (+30%) & registrations (+50%) |
-| `May 2023 – Dec 2023` | **Research Assistant** | Northeastern University · Seattle | Distributed SQL / NoSQL benchmarking (YCSB+T); transformer resume matching (+25% efficiency) |
-| `Feb 2020 – Nov 2022` | **Architectural Designer** | Ballinger · Philadelphia | 1.6M sq. ft. healthcare architecture; Python automation for Revit/Excel workflows |
+| `Aug 2026 – Present` | **AI Software Engineer (Conversational AI)** | **Agora** · Shanghai, China | R&D Cloud Apps Platform (UAP Team); building brain and memory systems for Voice AI Agents |
+| `Jul 2025 – Aug 2026` | **Generative AI Mobile App Developer** | **IDitor Inc.** · San Francisco, CA | Full lifecycle of EchoChat (Flutter + Next.js, Gemini/OpenAI/Claude, 30k+ geospatial memories clustering, OpenClaw Plugin & EchoMem Skill) |
+| `Sep 2024 – Jun 2025` | **Software Engineer Intern** | **IDitor Inc.** · Hillsborough, CA | RESTful APIs (TypeScript/Next.js), semantic user-matching (+20% accuracy), Vercel KV friend search, OpenAI chat API (-30% latency) |
+| `May 2024 – Aug 2024` | **Software Engineer Intern** | **Graph Academy** · Cupertino, CA | AI-driven dating app; scaled concurrent users (+35%), engagement (+30%), personalized interaction (+20%), new registrations (+50%) |
+| `May 2023 – Dec 2023` | **Research Assistant** | **Northeastern University** · Seattle, WA | Distributed SQL/NoSQL benchmarking (YCSB+T); transformer resume matching (+25% recruiter efficiency) |
+| `Feb 2020 – Nov 2022` | **Architectural Designer** | **Ballinger** · Philadelphia, PA | 1.6M sq. ft. healthcare project across SD/DD/CD phases; Python automation for Excel–Revit workflows |
 
-<sub>**Education:** Certificate in Data Analytics & Engineering (Northeastern, 2026) · MS Computer Science (Northeastern, 2025) · MS Design (UPenn, 2019) · B.Arch (RPI, 2018)</sub>
+<sub>**Education:** MS Computer Science (Northeastern University, May 2025 · GPA 3.879/4.0) · MS Design (University of Pennsylvania, Dec 2019) · B.Arch, Cum Laude (Rensselaer Polytechnic Institute, May 2018)<br />**Awards & Certificates:** Finalist, Memory Genesis Competition 2026 (EverMind, Apr 2026) · AWS Academy Data Engineering (Apr 2025) · Generative AI Fundamentals (Databricks Academy, Aug 2024)</sub>

@@ -242,8 +242,8 @@ def render_hero_svg() -> str:
   <!-- Top Metadata Strip -->
   <g font-family="{FONT_MONO}" font-size="10.5" letter-spacing="2.2">
     <rect x="56" y="42" width="6" height="6" fill="{ACCENT}"/>
-    <text x="72" y="48.5" fill="{ACCENT_BRIGHT}">01 / FOUNDING SOFTWARE ENGINEER · IDITOR INC</text>
-    <text x="1144" y="48.5" text-anchor="end" fill="{FG_MUTED}">37.7749° N · 122.4194° W · SF</text>
+    <text x="72" y="48.5" fill="{ACCENT_BRIGHT}">01 / AI SOFTWARE ENGINEER (CONVERSATIONAL AI) · AGORA</text>
+    <text x="1144" y="48.5" text-anchor="end" fill="{FG_MUTED}">31.2304° N · 121.4737° E · SHANGHAI</text>
   </g>
   <line x1="56" y1="64" x2="1144" y2="64" stroke="{BORDER}" stroke-width="0.8"/>
 
