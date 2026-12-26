@@ -40,12 +40,12 @@
   <g transform="translate(28, 86)">
     <rect x="0" y="0" width="484" height="10" rx="3" fill="#19140e"/>
     <g clip-path="url(#langs-bar-clip)">
-      <rect x="0.00" y="0" width="170.41" height="10" fill="#e6c35c"/>
-      <rect x="170.41" y="0" width="132.72" height="10" fill="#4f8fd6"/>
-      <rect x="303.14" y="0" width="55.13" height="10" fill="#c97b3a"/>
-      <rect x="358.27" y="0" width="50.66" height="10" fill="#d96b27"/>
-      <rect x="408.92" y="0" width="42.34" height="10" fill="#5b8ec4"/>
-      <rect x="451.26" y="0" width="32.74" height="10" fill="#d9637e"/>
+      <rect x="0.00" y="0" width="176.29" height="10" fill="#e6c35c"/>
+      <rect x="176.29" y="0" width="127.97" height="10" fill="#4f8fd6"/>
+      <rect x="304.26" y="0" width="53.15" height="10" fill="#c97b3a"/>
+      <rect x="357.41" y="0" width="48.86" height="10" fill="#d96b27"/>
+      <rect x="406.28" y="0" width="46.16" height="10" fill="#5b8ec4"/>
+      <rect x="452.44" y="0" width="31.56" height="10" fill="#d9637e"/>
     </g>
     <rect x="0.4" y="0.4" width="483.2" height="9.2" rx="2.8" stroke="#5e4630" stroke-width="0.8" fill="none"/>
   </g>
@@ -55,41 +55,41 @@
     <rect x="0" y="0" width="234" height="26" rx="4" fill="#19140e" fill-opacity="0.65" stroke="#33291e" stroke-width="0.75"/>
     <rect x="10" y="9" width="8" height="8" rx="1.5" fill="#e6c35c"/>
     <text x="26" y="17" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" letter-spacing="0.4" fill="#f3ebd9">JavaScript</text>
-    <text x="222" y="17" text-anchor="end" font-family="'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" fill="#9c9182">35.2%</text>
+    <text x="222" y="17" text-anchor="end" font-family="'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" fill="#9c9182">36.4%</text>
   </g>
   <g transform="translate(28, 150)">
     <rect x="0" y="0" width="234" height="26" rx="4" fill="#19140e" fill-opacity="0.65" stroke="#33291e" stroke-width="0.75"/>
     <rect x="10" y="9" width="8" height="8" rx="1.5" fill="#4f8fd6"/>
     <text x="26" y="17" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" letter-spacing="0.4" fill="#f3ebd9">TypeScript</text>
-    <text x="222" y="17" text-anchor="end" font-family="'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" fill="#9c9182">27.4%</text>
+    <text x="222" y="17" text-anchor="end" font-family="'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" fill="#9c9182">26.4%</text>
   </g>
   <g transform="translate(28, 182)">
     <rect x="0" y="0" width="234" height="26" rx="4" fill="#19140e" fill-opacity="0.65" stroke="#33291e" stroke-width="0.75"/>
     <rect x="10" y="9" width="8" height="8" rx="1.5" fill="#c97b3a"/>
     <text x="26" y="17" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" letter-spacing="0.4" fill="#f3ebd9">Java</text>
-    <text x="222" y="17" text-anchor="end" font-family="'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" fill="#9c9182">11.4%</text>
+    <text x="222" y="17" text-anchor="end" font-family="'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" fill="#9c9182">11.0%</text>
   </g>
   <g transform="translate(278, 118)">
     <rect x="0" y="0" width="234" height="26" rx="4" fill="#19140e" fill-opacity="0.65" stroke="#33291e" stroke-width="0.75"/>
     <rect x="10" y="9" width="8" height="8" rx="1.5" fill="#d96b27"/>
     <text x="26" y="17" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" letter-spacing="0.4" fill="#f3ebd9">HTML</text>
-    <text x="222" y="17" text-anchor="end" font-family="'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" fill="#9c9182">10.5%</text>
+    <text x="222" y="17" text-anchor="end" font-family="'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" fill="#9c9182">10.1%</text>
   </g>
   <g transform="translate(278, 150)">
     <rect x="0" y="0" width="234" height="26" rx="4" fill="#19140e" fill-opacity="0.65" stroke="#33291e" stroke-width="0.75"/>
     <rect x="10" y="9" width="8" height="8" rx="1.5" fill="#5b8ec4"/>
     <text x="26" y="17" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" letter-spacing="0.4" fill="#f3ebd9">Python</text>
-    <text x="222" y="17" text-anchor="end" font-family="'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" fill="#9c9182">8.7%</text>
+    <text x="222" y="17" text-anchor="end" font-family="'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" fill="#9c9182">9.5%</text>
   </g>
   <g transform="translate(278, 182)">
     <rect x="0" y="0" width="234" height="26" rx="4" fill="#19140e" fill-opacity="0.65" stroke="#33291e" stroke-width="0.75"/>
     <rect x="10" y="9" width="8" height="8" rx="1.5" fill="#d9637e"/>
     <text x="26" y="17" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" letter-spacing="0.4" fill="#f3ebd9">C++</text>
-    <text x="222" y="17" text-anchor="end" font-family="'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" fill="#9c9182">6.8%</text>
+    <text x="222" y="17" text-anchor="end" font-family="'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" fill="#9c9182">6.5%</text>
   </g>
 
   <!-- Footer -->
   <line x1="28" y1="219" x2="512" y2="219" stroke="#33291e" stroke-width="0.8"/>
   <text x="28" y="236" font-family="'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" letter-spacing="1.3" fill="#6d6458">INDEXED 35 PUBLIC REPOS</text>
-  <text x="512" y="236" text-anchor="end" font-family="'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" letter-spacing="1.2" fill="#6d6458">SYNCED 2026-12-25</text>
+  <text x="512" y="236" text-anchor="end" font-family="'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" letter-spacing="1.2" fill="#6d6458">SYNCED 2026-12-26</text>
 </svg>

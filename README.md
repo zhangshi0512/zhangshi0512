@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://zhangshi0512.github.io/">
-    <img src="./profile/banner.svg" alt="Shi Zhang — Engineer & Designer. Design Meets Computer Science." width="100%" />
+    <img src="./profile/banner.svg?v=202612260345" alt="Shi Zhang — Engineer & Designer. Design Meets Computer Science." width="100%" />
   </a>
 </p>
 
@@ -15,9 +15,9 @@
 </p>
 
 <p align="center">
-  <img src="./profile/telemetry.svg" alt="GitHub Telemetry" width="49.2%" />
+  <img src="./profile/telemetry.svg?v=202612260345" alt="GitHub Telemetry" width="49.2%" />
   &nbsp;
-  <img src="./profile/languages.svg" alt="Most Used Languages" width="49.2%" />
+  <img src="./profile/languages.svg?v=202612260345" alt="Most Used Languages" width="49.2%" />
 </p>
 
 ---
